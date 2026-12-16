@@ -18,9 +18,6 @@ jobs:
           java-version: '17'
           distribution: 'temurin'
 
-      - name: Setup Android SDK
-        uses: android-actions/setup-android@v3
-
       - name: Generate Native Android WebView Project
         run: |
           mkdir -p native-app/app/src/main/java/com/spellingadventure/k5
