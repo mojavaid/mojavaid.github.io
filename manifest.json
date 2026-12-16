@@ -1,0 +1,45 @@
+{
+  "id": "./",
+  "name": "Spelling Adventure (K-5)",
+  "short_name": "Spelling App",
+  "description": "Interactive K-5 multi-player spelling practice game for kids and Amazon Fire Tablets.",
+  "start_url": "./",
+  "scope": "./",
+  "dir": "ltr",
+  "lang": "en-US",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#e0f2fe",
+  "theme_color": "#6366f1",
+  "categories": [
+    "education",
+    "kids",
+    "games"
+  ],
+  "icons": [
+    {
+      "src": "./icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "maskable"
+    },
+    {
+      "src": "./icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}
