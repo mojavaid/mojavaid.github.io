@@ -1,0 +1,24 @@
+{
+  "background_color": "#ffffff",
+  "dir": "ltr",
+  "display": "standalone",
+  "name": "Spelling Adventure",
+  "orientation": "any",
+  "scope": "/",
+  "short_name": "Spelling Adventure",
+  "start_url": "/",
+  "theme_color": "#0284c7",
+  "icons": [
+    {
+      "src": "data:image/svg+xml;charset=utf-8,&lt;svg xmlns%3D\"http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg\" viewBox%3D\"0 0 512 512\"&gt;&lt;rect width%3D\"512\" height%3D\"512\" rx%3D\"112\" fill%3D\"%230ea5e9\"%2F&gt;&lt;circle cx%3D\"256\" cy%3D\"256\" r%3D\"196\" fill%3D\"%23fef08a\"%2F&gt;&lt;text x%3D\"50%25\" y%3D\"56%25\" dominant-baseline%3D\"middle\" text-anchor%3D\"middle\" font-size%3D\"240\"&gt;🐝&lt;%2Ftext&gt;&lt;%2Fsvg&gt;",
+      "isSquare": false,
+      "isPng": false,
+      "isWebp": false,
+      "isJpg": false,
+      "width": 0,
+      "is512x512": false,
+      "is256x256": false,
+      "is192x192": false
+    }
+  ]
+}
